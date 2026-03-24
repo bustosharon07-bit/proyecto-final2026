@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bootstarp 5.0</title>
+    <!-- seccion de links-->
+    <link rel="shortcut icon" href="" type="image/x-icon">
+    <script src="https://kit.fontawesome.com/a1124a3708.js" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+</head>
+
+<body>
+    <!-- menu principal -->
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Navbar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Pricing</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            tu cuenta
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <li><a class="dropdown-item bg-dark text white" href="#">nicio sesion</a></li>
+                            <li><a class="dropdown-item bg-dark text white" href="#">regstro</a></li>
+                            <li><a class="dropdown-item bg-dark text white" href="#">cerrar sesion</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!--  seccion-->
+
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://i0.wp.com/ciudadregion.com/uploads/2022/05/computador-alta-calidad.jpg?fit=1200%2C722&ssl=1"
+                    class="d-block w-100" alt="computadora">
+            </div>
+            <div class="carousel-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzcAE_DIuOKl6Fv19XqYolpe64-kEQEox8uA&s"
+                    class="d-block w-100" alt="tablet">
+            </div>
+            <div class="carousel-item">
+                <img src="https://media.tycsports.com/files/2022/12/13/515587/celulares_416x234.webp"
+                    class="d-block w-100" alt="celulares">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <!-- seccion de servicios(cards)  -->
+    <section id="servicios" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Nuestros Servicios</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card h-100" style="width: 18rem;">
+                        <img src="https://www.enter.co/wp-content/uploads/2023/04/xiaomi-12t-pro-black-1200x900.jpg" class="card-img-top" alt="celular">
+                        <div class="card-body">
+                            <h5 class="card-title">Venta de Celulares</h5>
+                            <p class="card-text">vendemos todo tipo de celulares.</p>
+                            <a href="#" class="btn btn-primary">Ver mas</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100" style="width: 18rem;">
+                        <img src="https://concepto.de/wp-content/uploads/2020/06/Computadora-de-escritorio-scaled-e1724955496406.jpg" class="card-img-top" alt="cOMPUTADOR">
+                        <div class="card-body">
+                            <h5 class="card-title">Venta de Computadores</h5>
+                            <p class="card-text">Vendemos todo tipo de computadores.</p>
+                            <a href="#" class="btn btn-primary">Ver mas</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100" style="width: 18rem;">
+                        <img src="https://www.cnet.com/a/img/resize/383e042ae9ed2b74bb9fb55b21cf05f958c3fb10/hub/2024/10/21/b66c738b-b6c3-43f9-916e-ceb93dd56183/ipadmini-2024-2.jpg?auto=webp&fit=crop&height=675&width=1200" class="card-img-top" alt="tablet">
+                        <div class="card-body">
+                            <h5 class="card-title">Venta de Tablet</h5>
+                            <p class="card-text">Vendemos todo tipo de tablet´s</p>
+                            <a href="#" class="btn btn-primary">Ver mas</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- seccion de marcas -->
+                <section class="py-5 bg-white">
+                    <div class="container">
+                        <h2 class="text-center mb-4">Nuestros Clientes</h2>
+                        <div class="marquee">
+                            <div class="marquee-content d-flex align-items-center">
+                                <img src="" alt="" class="mx4" height="50px">
+                            <img src="" alt="" class="mx4" height="50px">
+                            <img src="" alt="" class="mx4" height="50px">
+                            <img src="" alt="" class="mx4" height="50px">                           
+                            
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!--  -->
+            </div>
+        </div>
+    </section>
+    <section class="py-5">
+                    <div class="container">
+                        <h2 class="text-center mb-4">Nuestros Clientes</h2>
+                        <div class="marquee-content d-flex align-items-center">
+                            <img src="https://1000marcas.net/wp-content/uploads/2020/01/iPhone-Logo-2007.png" alt=""
+                                class="mx-4 " height="50px">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Samsung_Orig_Wordmark_BLACK_RGB.png"
+                                alt="" class="mx-4 " height="50px">
+                            <img src="https://download.logo.wine/logo/Honor_(brand)/Honor_(brand)-Logo.wine.png" alt=""
+                                class="mx-4 " height="50px">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrmsqM49RTXOup2LUEHtwluLA1_9OlVdM9Ww&s "
+                                alt="" class="mx-4 " height="50px">
+                            <!-- duplicar -->
+                            <img src="" alt="" class="mx-4 " height="50px"> <img src=" " alt="" class="mx-4 "
+                                height="50px"> <img src=" " alt="" class="mx-4 " height="50px"> <img src=" " alt=""
+                                class="mx-4 " height="50px">
+                        </div>
+                    </div>
+                </section>
+                <!-- seccion contacto -->
+                <section id="contacto" class="py-5 bg-ligth">
+                    <div class="container">
+                        <h2 class="text-center mb-4">Contactenos</h2>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <form>
+                                    <div class="mb-3">
+                                        <label for="exampleInputEmail1" class="form-label">Nombre:</label>
+                                        <input type="email" class="form-control" id="exampleInputEmail1"
+                                            aria-describedby="emailHelp">
+                                        <div id="emailHelp" class="form-text">Escriba su nombre completo</div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="exampleInputPassword1" class="form-label">Correo</label>
+                                        <input type="password" class="form-control" id="exampleInputPassword1">
+                                    </div>
+                                    <div class="mb-3 form-check">
+                                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                                        <label class="form-check-label" for="exampleCheck1">Acepto condiciones</label>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary">Enviar</button>
+                                </form>
+                            </div>
+                            <!-- seccion de mapa -->
+                            <div class="col-md-6">
+                                <h5 class="mb-3">nuestra ubicacion</h5>
+
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15906.529275310566!2d-74.0677035!3d4.6594785000000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9a5f3f535297%3A0xf509f2cb0f590c3!2sUnilago.!5e0!3m2!1ses-419!2sco!4v1773759834859!5m2!1ses-419!2sco" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+<!-- Footer con Redes Sociales -->
+  <footer class="bg-dark text-white text-center py-4">
+    <p class="mb-2">&copy; 2025 Mi Empresa. Todos los derechos reservados.</p>
+    <div class="social-icons">
+      <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+      <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+  </footer>
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
